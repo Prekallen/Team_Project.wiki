@@ -1,7 +1,9 @@
 API
- - younghaa
-Database
+ - KedricKim
+
+Database & Server
  - prekallen
+
 View
  - SongWooJae
- - KedricKim
+ - younghaa
